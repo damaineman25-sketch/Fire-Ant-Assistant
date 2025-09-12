@@ -1,0 +1,16 @@
+Copy code 
+Tsx 
+import React from ' react ' ; export default function App ( { 
+return < div > Jane Admin Dashboard ( MVP ) < / div > ; 
+} 
+README.md ( quick start ) 
+Copy code 
+# JANE - Fire Ant MVP 
+## Prereqs - Node.js 18+ - Docker Desktop 
+## 1 ) Start database cp.env.example.env # ( edit DB creds if desired ) docker compose up -d 
+## 2 ) Install and run API cd api && npm i npm run dev 
+# API on http : // localhost : 8080 / health 
+## 3 ) Run Web dashboard cd ../web && npm i npm run dev 
+# open the printed localhost URL 
+## 4 ) ( Optional ) Run Mobile app cd ../app && npm i npm run start 
+# follow Expo prompts for iOS / Android 

@@ -1,0 +1,48 @@
+SafeMode SystemUI = Software Architect GPT 
+@ 
+Copy code 
+Bash 
+fireant - platform / --README.md Requirements , Method ) 
+# High - level spec + instructions ( copy Background , 
+# Documentation & diagrams architecture.puml # PlantUML diagrams workflows.puml #Workflow diagrams 
+-docs / 
+# Database schema ( Postgres + PostGIS ) # Node.js ( NestJS / Express ) backend 
+-schema.sql 
+backend / 
+package.json 
+src / 
+main.ts 
+# App entrypoint 
+modules / 
+auth / 
+-reports / 
+nests / 
+drones / 
+rewards / 
+content / common / 
+test / 
+migrations / # SQL migrations copied from schema.sql 
+# React Native app ( Citizen + Pro ) 
+-mobile / 
+package.json 
+App.tsx 
+# Entry point 
+screens / 
+HomeScreen.tsx 
+-ReportScreen.tsx 
+ActivityScreen.tsx 
+SafetyScreen.tsx 
+WorkModeScreen.tsx components / -web - dashboard / package.json 
+# React.js dashboard ( gov + pro web ) 
+src / 
+index.tsx components / -pages / 
+MapView.tsx 
+ValidationQueue.tsx MetricsDashboard.tsx #Infrastructure setup 
+infra / 
+docker - compose.yml # Local dev stack ( API + DB + PostGIS ) 
+k8s / 
+# Kubernetes manifests ( for scaling ) # Optional : cloud infra provisioning 
+-terraform / .gitignore 
+Ask anything 
+
+< 
