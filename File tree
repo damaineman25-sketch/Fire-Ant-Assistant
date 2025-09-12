@@ -1,0 +1,30 @@
+fireant-app/
+├─ README.md              # project overview + instructions
+├─ .env.example           # environment variables template
+├─ docker-compose.yml     # runs Postgres + Adminer
+├─ db/
+│  ├─ migrations/
+│  │  └─ 001_init.sql     # paste full SQL schema here
+├─ api/                   # backend
+│  ├─ package.json
+│  ├─ tsconfig.json
+│  └─ src/
+│     ├─ index.ts         # express server bootstrap
+│     ├─ db.ts            # DB pool connection
+│     └─ routes/
+│        ├─ auth.ts
+│        ├─ reports.ts
+│        ├─ validation.ts
+│        ├─ nests.ts
+│        ├─ drone.ts
+│        ├─ rewards.ts
+│        └─ content.ts
+├─ app/                   # React Native (Expo)
+│  ├─ package.json
+│  └─ App.tsx
+└─ web/                   # React (Vite)
+   ├─ package.json
+   ├─ src/
+   │  ├─ main.tsx
+   │  └─ App.tsx
+   └─ index.html
